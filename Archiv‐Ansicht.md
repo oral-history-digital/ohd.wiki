@@ -7,7 +7,7 @@ Die **Rasteransicht** ermöglicht Ihnen eine übersichtliche Darstellung der ein
 
 Die **Listenansicht** ordnet die einzelnen Metadaten zu den interviews in einer Liste an, und bietet einen Überblick über mehr Interviews auf einmal. 
 
-Die **Workflowansicht** dient vor allem der Erschließung der einzelnen Interviews, da hier Aufgaben an verschiedene Bearbeiter\*innen vergeben werden können und so ein Überblick über den Erschließungsfortschritt Ihres Archivs angezeigt wird. Mehr Informationen dazu finden Sie in dem Kapitel [Workflowmanagement](/spaces/ohd/pages/1288077615/9.+Workflowansicht+Suche+im+Archiv). 
+Die **Workflowansicht** dient vor allem der Erschließung der einzelnen Interviews, da hier Aufgaben an verschiedene Bearbeiter\*innen vergeben werden können und so ein Überblick über den Erschließungsfortschritt Ihres Archivs angezeigt wird. Mehr Informationen dazu finden Sie in dem Kapitel [Workflowmanagement](https://github.com/oral-history-digital/ohd/wiki/9.-Workflowansicht-(Suche-im-Archiv)). 
 
 **Bitte beachten:** Die Workflowansicht unter "Suche im Archiv" ist aktuell standardmäßig deaktiviert. 
 
