@@ -1,6 +1,9 @@
 
 [de](../../../../de.md) > [Hilfe zum Interviewportal 'Oral-History.Digital'](../../../Hilfe%20zum%20Interviewportal%20'Oral-History.Digital'.md) > [Erschließen in der Redaktionsansicht](../../Erschließen%20in%20der%20Redaktionsansicht.md) > [2. Suche im Archiv](../2.%20Suche%20im%20Archiv.md)
 
+
+<img width="1433" height="782" alt="Bildschirmfoto 2023-01-10 um 18 09 18" src="https://github.com/user-attachments/assets/ebe433b1-eda1-4db6-bb01-5eb90a9f04ed" />
+
 In der Archivsuche haben die Benutzer\*innen die Möglichkeit zwischen drei verschiedenen Arten von Ansichten für Ihre Suchergebnisse zu wählen: 
 
 Die **Rasteransicht** ermöglicht Ihnen eine übersichtliche Darstellung der einzelnen Interviews inklusive der Darstellung eines Thumbnail-Bildes, das als Vorschau zu dem Interview fungiert. [Wie Sie diese Thumbnail Bilder zu Ihren Interviews hochladen wird hier erklärt](/spaces/ohd/pages/1488421883/Upload+der+Masterfiles+und+Vorschaubilder).
@@ -15,6 +18,8 @@ Falls Sie diese Funktion zum Erschließen einzelner Interviews nutzen wollen, me
 
 ## Volltextsuche – Allgemeines
 
+<img width="1434" height="779" alt="Bildschirmfoto 2023-01-10 um 18 10 30" src="https://github.com/user-attachments/assets/ebbab1d2-1e83-4c8d-a415-9f8d4dc73a88" />
+
 Bei der Suche über das ganze Archiv wird die Anzahl der Interviews als Suchergebnis angezeigt, für jedes Interviews dann die Anzahl der Suchergebnisse innerhalb eines Interviews mit der Zahl rechts (Listenansicht) bzw. oben rechts auf dem Foto (Rasteransicht). In der Rasteransicht ermöglicht ein Klick auf diese Zahl das Anzeigen der gefundenen Satzteile aus dem Transkript, die sich mit den Pfeilen durchblättern lassen. Ein Klick auf Foto oder Namen der Interviewten führt zur Seite "[Suche im Interview](/spaces/ohd/pages/1284047243/Suche+im+Interview)", die die Suchergebnisse nach Transkript, Mitwirkenden und den Erschließungsdaten aufschlüsselt. 
 
 Sowohl die in der Raster- als auch die in der Listenansicht angezeigten Metadaten lassen sich unter dem Menüpunkt "[Metadaten bearbeiten](/spaces/ohd/pages/1280644951/Metadaten+bearbeiten)" auswählen und verändern.
@@ -26,6 +31,8 @@ Falls der\*die Benutzer\*in eine Neue Suche starten will, klickt er\*sie zuerst 
 **Hinweis:** Akzente und Sonderzeichen wie "ß" oder "é" werden auch mithilfe ähnlicher Zeichen wie "ss" und "e" gefunden, also zum Beispiel "nino" = "niño" oder "Spass" = "Spaß".                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
 
 ## Volltextsuche – Boolesche Operatoren 
+
+<img width="1439" height="837" alt="Bildschirmfoto 2023-06-26 um 11 19 33" src="https://github.com/user-attachments/assets/3ced06a2-b90f-4790-b240-4d745ddd732f" />
 
 Für die Volltextsuche auf der rechten Seite der Archivansicht können folgende Booleschen Operatoren verwendet werden. Diese müssen immer in Großbuchstaben geschrieben sein. Im folgenden werden die einzelnen Operatoren anhand des Namens "Max Mustermann" beschrieben: 
 
